@@ -1,0 +1,14 @@
+services:
+  dbservices:
+    image: mysql
+    container_name: shifter
+
+    ports:
+      - "3307:3306"
+
+    environment:
+      MYSQL_ROOT_PASSWORD: yash2005
+      MYSQL_DATABASE: shiftdb
+
+    volumes:
+      - C:/Users/Yash/Desktop/schedule:/var/lib/mysql
